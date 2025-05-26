@@ -1,0 +1,101 @@
+task_id,title,description,created_date,due_date,priority,category,assigned_to,status,estimated_hours
+1,Document authorization,This is a documentation task for the project.,2025-05-04,2025-05-05,medium,documentation,john.doe,todo,6
+2,Update docs UI,This is a documentation task for the project. This is related to the previous task.,2025-05-14,2025-05-29,medium,documentation,mike.brown,todo,11
+3,Implement UI,This is a feature task for the project. This is a medium priority task.,2025-05-06,2025-05-20,medium,feature,mike.brown,in_progress,7
+4,Manual ,This is a documentation task for the project. Take your time with this one. This is a low priority task. backlog.,2025-05-14,2025-05-20,low,documentation,john.doe,todo,2
+5,New ,This is a feature task for the project. Take your time with this one. This is a medium priority task. medium.,2025-04-30,2025-05-05,medium,feature,sara.johnson,todo,11
+6,Wiki ,This is a documentation task for the project.,2025-05-08,2025-05-17,low,documentation,emma.wilson,todo,4
+7,Clean authentication,This is a refactoring task for the project. This is a medium priority task.,2025-05-16,2025-05-30,medium,refactoring,jane.smith,in_progress,5
+8,Performance UI,This is a refactoring task for the project. Please complete this as soon as possible. This is a high priority task. critical.,2025-05-21,2025-06-10,high,refactoring,robert.taylor,done,14
+9,Coverage ,This is a testing task for the project. This is a medium priority task.,2025-05-11,2025-05-13,medium,testing,jane.smith,in_progress,12
+10,Readme authentication,This is a documentation task for the project. This is related to the previous task.,2025-05-03,2025-05-19,high,documentation,lisa.white,in_progress,14
+11,Crash database,This is a bug_fix task for the project. This is related to the previous task.,2025-05-03,2025-05-05,medium,bug_fix,john.doe,in_progress,5
+12,Broken API,This is a bug_fix task for the project. This is blocking other team members.,2025-04-30,2025-05-18,medium,bug_fix,alex.wong,done,3
+13,Improve API,This is a refactoring task for the project.,2025-05-13,2025-05-24,medium,refactoring,mike.brown,in_progress,8
+14,Implement ,This is a feature task for the project. This is a follow-up to the previous implementation. This is a medium priority task.,2025-05-04,2025-05-05,medium,feature,mike.brown,in_progress,13
+15,Add ,This is a feature task for the project. This is related to the previous task.,2025-05-24,2025-06-08,medium,feature,alex.wong,todo,6
+16,Defect ,This is a bug_fix task for the project. Please complete this as soon as possible.,2025-05-10,2025-05-25,medium,bug_fix,robert.taylor,review,14
+17,Clean ,This is a refactoring task for the project.,2025-05-12,2025-05-21,low,refactoring,john.doe,todo,13
+18,Bug UI,This is a bug_fix task for the project.,2025-05-13,2025-05-30,high,bug_fix,jane.smith,review,4
+19,Refactor ,This is a refactoring task for the project. This is a follow-up to the previous implementation. This is a medium priority task. medium.,2025-04-29,2025-05-09,medium,refactoring,lisa.white,todo,13
+20,Fix frontend,This is a bug_fix task for the project.,2025-04-27,2025-05-01,low,bug_fix,jane.smith,review,5
+21,Verify module,This is a testing task for the project.,2025-05-02,2025-05-17,high,testing,jane.smith,review,7
+22,Feature database,This is a feature task for the project. This is a low priority task.,2025-05-20,2025-05-27,low,feature,jane.smith,in_progress,11
+23,Verify authorization,This is a testing task for the project.,2025-05-18,2025-05-24,medium,testing,alex.wong,in_progress,14
+24,Fix database,This is a bug_fix task for the project. Make sure to add tests for this.,2025-05-08,2025-05-24,low,bug_fix,emma.wilson,review,6
+25,Test authentication,This is a testing task for the project.,2025-05-17,2025-05-18,medium,testing,jane.smith,todo,13
+26,Error ,This is a bug_fix task for the project. Make sure to add tests for this.,2025-05-04,2025-05-19,medium,bug_fix,john.doe,todo,11
+27,Error authorization,This is a bug_fix task for the project.,2025-05-10,2025-05-21,medium,bug_fix,john.doe,in_progress,12
+28,Readme authentication,This is a documentation task for the project. This is a medium priority task.,2025-05-01,2025-05-17,medium,documentation,sara.johnson,done,14
+29,New frontend,This is a feature task for the project.,2025-05-19,2025-05-22,low,feature,david.miller,in_progress,4
+30,New ,This is a feature task for the project. This is blocking other team members.,2025-05-07,2025-05-09,low,feature,jane.smith,todo,11
+31,Integration test API,This is a testing task for the project. Please complete this as soon as possible.,2025-05-08,2025-05-16,low,testing,emma.wilson,in_progress,1
+32,Update docs authorization,This is a documentation task for the project. This is a follow-up to the previous implementation.,2025-05-20,2025-05-30,medium,documentation,jane.smith,review,3
+33,Integration test database,This is a testing task for the project. This is a medium priority task.,2025-04-27,2025-05-11,medium,testing,mike.brown,review,5
+34,Bug ,This is a bug_fix task for the project. This is related to the previous task.,2025-05-16,2025-05-22,medium,bug_fix,jane.smith,todo,11
+35,Update docs ,This is a documentation task for the project. Make sure to add tests for this. This is a medium priority task.,2025-04-27,2025-04-30,medium,documentation,alex.wong,todo,1
+36,Coverage ,This is a testing task for the project.,2025-05-07,2025-05-24,medium,testing,jane.smith,in_progress,15
+37,Document authentication,This is a documentation task for the project. Please complete this as soon as possible.,2025-05-06,2025-05-12,low,documentation,david.miller,todo,7
+38,Integration test ,This is a testing task for the project. Documentation should be updated after completion.,2025-05-16,2025-06-02,medium,testing,robert.taylor,review,1
+39,Create ,This is a feature task for the project. Documentation should be updated after completion.,2025-05-08,2025-05-25,medium,feature,robert.taylor,done,7
+40,Coverage ,This is a testing task for the project. Make sure to add tests for this.,2025-05-08,2025-05-21,medium,testing,jane.smith,done,16
+41,Feature ,This is a feature task for the project. Documentation should be updated after completion.,2025-05-12,2025-05-25,medium,feature,david.miller,todo,9
+42,Add UI,This is a feature task for the project.,2025-05-12,2025-05-15,high,feature,robert.taylor,todo,11
+43,Guide module,This is a documentation task for the project. Make sure to add tests for this.,2025-05-14,2025-05-19,medium,documentation,mike.brown,todo,1
+44,Document frontend,This is a documentation task for the project. Please complete this as soon as possible. This is a high priority task.,2025-05-09,2025-05-24,high,documentation,sara.johnson,in_progress,15
+45,Document UI,This is a documentation task for the project. Please complete this as soon as possible.,2025-05-21,2025-05-26,medium,documentation,alex.wong,in_progress,11
+46,Clean ,This is a refactoring task for the project.,2025-05-01,2025-05-13,high,refactoring,robert.taylor,todo,15
+47,Clean API,This is a refactoring task for the project. This is a low priority task.,2025-05-02,2025-05-15,low,refactoring,mike.brown,in_progress,4
+48,Unit test frontend,This is a testing task for the project. Please complete this as soon as possible.,2025-05-07,2025-05-16,medium,testing,lisa.white,review,8
+49,Add ,This is a feature task for the project. This is related to the previous task.,2025-05-18,2025-06-01,medium,feature,alex.wong,in_progress,4
+50,Optimize UI,This is a refactoring task for the project. Please complete this as soon as possible.,2025-05-22,2025-05-30,low,refactoring,lisa.white,in_progress,8
+51,Document authorization,This is a documentation task for the project. This is blocking other team members.,2025-05-20,2025-05-25,medium,documentation,jane.smith,done,3
+52,Coverage frontend,This is a testing task for the project. This is related to the previous task.,2025-05-17,2025-05-24,medium,testing,jane.smith,done,13
+53,Unit test ,This is a testing task for the project. This is blocking other team members. This is a low priority task.,2025-05-22,2025-06-08,low,testing,mike.brown,in_progress,4
+54,Qa module,This is a testing task for the project. This is a medium priority task.,2025-05-02,2025-05-18,medium,testing,robert.taylor,todo,16
+55,Broken ,This is a bug_fix task for the project.,2025-05-12,2025-05-23,medium,bug_fix,jane.smith,todo,4
+56,Manual authentication,This is a documentation task for the project. This is related to the previous task.,2025-05-17,2025-05-21,medium,documentation,emma.wilson,review,9
+57,Test frontend,This is a testing task for the project. Please complete this as soon as possible.,2025-05-17,2025-05-23,medium,testing,robert.taylor,review,7
+58,Create database,This is a feature task for the project.,2025-05-16,2025-05-24,high,feature,david.miller,todo,4
+59,Issue backend,This is a bug_fix task for the project. Take your time with this one.,2025-05-06,2025-05-19,high,bug_fix,mike.brown,todo,1
+60,Feature authentication,This is a feature task for the project. This is blocking other team members.,2025-05-14,2025-05-19,low,feature,emma.wilson,todo,8
+61,Issue authentication,This is a bug_fix task for the project.,2025-04-29,2025-05-19,medium,bug_fix,emma.wilson,in_progress,4
+62,Document authentication,This is a documentation task for the project.,2025-05-12,2025-05-19,medium,documentation,robert.taylor,todo,15
+63,New ,This is a feature task for the project. Take your time with this one. This is a high priority task. important.,2025-05-05,2025-05-16,high,feature,robert.taylor,todo,4
+64,Improve database,This is a refactoring task for the project.,2025-05-24,2025-05-28,low,refactoring,sara.johnson,todo,7
+65,Broken database,This is a bug_fix task for the project. Make sure to add tests for this. This is a low priority task. minor.,2025-05-05,2025-05-21,low,bug_fix,david.miller,review,11
+66,Qa frontend,This is a testing task for the project.,2025-05-24,2025-06-10,medium,testing,david.miller,todo,8
+67,Verify ,This is a testing task for the project. Make sure to add tests for this.,2025-05-13,2025-05-17,medium,testing,robert.taylor,todo,8
+68,Qa ,This is a testing task for the project.,2025-05-14,2025-05-22,low,testing,emma.wilson,review,8
+69,Clean backend,This is a refactoring task for the project.,2025-05-24,2025-06-04,low,refactoring,sara.johnson,in_progress,6
+70,Wiki ,This is a documentation task for the project. Documentation should be updated after completion.,2025-05-04,2025-05-07,medium,documentation,lisa.white,in_progress,8
+71,New authorization,This is a feature task for the project. This is a medium priority task. standard.,2025-05-06,2025-05-13,medium,feature,robert.taylor,review,8
+72,Verify ,This is a testing task for the project. Take your time with this one.,2025-05-14,2025-05-19,high,testing,david.miller,in_progress,2
+73,Feature database,This is a feature task for the project. This is a follow-up to the previous implementation. This is a low priority task. trivial.,2025-05-17,2025-06-03,low,feature,emma.wilson,in_progress,12
+74,Wiki ,This is a documentation task for the project. This is blocking other team members.,2025-05-09,2025-05-22,medium,documentation,mike.brown,todo,5
+75,Integration test backend,This is a testing task for the project. Make sure to add tests for this. This is a medium priority task. normal.,2025-05-05,2025-05-22,medium,testing,jane.smith,todo,2
+76,Functionality ,This is a feature task for the project. This is a medium priority task. standard.,2025-05-21,2025-06-01,medium,feature,sara.johnson,todo,2
+77,Optimize ,This is a refactoring task for the project. This is a medium priority task.,2025-05-09,2025-05-13,medium,refactoring,lisa.white,in_progress,3
+78,Coverage authorization,This is a testing task for the project. This is a follow-up to the previous implementation.,2025-04-30,2025-05-18,high,testing,emma.wilson,todo,14
+79,Refactor ,This is a refactoring task for the project. This is blocking other team members.,2025-05-22,2025-05-23,low,refactoring,robert.taylor,todo,9
+80,Performance ,This is a refactoring task for the project. Make sure to add tests for this.,2025-04-30,2025-05-05,high,refactoring,alex.wong,review,4
+81,Clean module,This is a refactoring task for the project.,2025-04-27,2025-04-29,medium,refactoring,david.miller,todo,14
+82,Clean ,This is a refactoring task for the project. Make sure to add tests for this.,2025-05-10,2025-05-16,medium,refactoring,alex.wong,review,16
+83,Crash ,This is a bug_fix task for the project. Documentation should be updated after completion.,2025-04-29,2025-05-11,low,bug_fix,emma.wilson,todo,4
+84,Unit test frontend,This is a testing task for the project. Please complete this as soon as possible.,2025-05-17,2025-05-31,low,testing,john.doe,todo,15
+85,Clean backend,This is a refactoring task for the project. This is related to the previous task.,2025-05-05,2025-05-13,medium,refactoring,emma.wilson,todo,13
+86,Manual database,This is a documentation task for the project. Please complete this as soon as possible. This is a high priority task.,2025-04-28,2025-05-14,high,documentation,robert.taylor,in_progress,10
+87,Create database,This is a feature task for the project. This is blocking other team members.,2025-05-03,2025-05-23,medium,feature,jane.smith,todo,5
+88,Create API,This is a feature task for the project. This is related to the previous task.,2025-05-14,2025-05-19,medium,feature,mike.brown,todo,13
+89,Integration test backend,This is a testing task for the project. Documentation should be updated after completion.,2025-05-04,2025-05-09,high,testing,lisa.white,done,15
+90,Crash authorization,This is a bug_fix task for the project. Take your time with this one. This is a low priority task. backlog.,2025-05-23,2025-06-07,low,bug_fix,lisa.white,review,13
+91,Broken frontend,This is a bug_fix task for the project. Make sure to add tests for this.,2025-05-01,2025-05-05,high,bug_fix,john.doe,done,1
+92,Optimize ,This is a refactoring task for the project. This is related to the previous task.,2025-05-08,2025-05-20,high,refactoring,david.miller,todo,14
+93,Performance ,This is a refactoring task for the project. This is blocking other team members. This is a low priority task. trivial.,2025-05-01,2025-05-19,low,refactoring,alex.wong,todo,9
+94,Wiki API,This is a documentation task for the project. This is blocking other team members.,2025-05-23,2025-05-25,low,documentation,robert.taylor,todo,5
+95,Qa ,This is a testing task for the project. Please complete this as soon as possible.,2025-05-09,2025-05-10,medium,testing,sara.johnson,todo,11
+96,Test ,This is a testing task for the project. This is a low priority task. backlog.,2025-05-15,2025-05-31,low,testing,sara.johnson,review,12
+97,Coverage ,This is a testing task for the project. This is blocking other team members.,2025-05-23,2025-05-27,low,testing,david.miller,todo,3
+98,Bug UI,This is a bug_fix task for the project. Documentation should be updated after completion.,2025-05-03,2025-05-04,high,bug_fix,robert.taylor,todo,9
+99,Manual ,This is a documentation task for the project. Please complete this as soon as possible.,2025-05-25,2025-05-26,medium,documentation,john.doe,in_progress,12
+100,Error module,This is a bug_fix task for the project. This is a high priority task. important.,2025-04-29,2025-05-02,high,bug_fix,alex.wong,review,15
